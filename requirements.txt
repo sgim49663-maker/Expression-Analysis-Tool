@@ -1,0 +1,7 @@
+pandas
+numpy
+plotly
+xlsxwriter
+python-pptx
+openpyxl
+streamlit
